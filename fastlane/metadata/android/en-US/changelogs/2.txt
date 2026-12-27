@@ -1,0 +1,4 @@
+- Initial F-Droid ready release with neutral defaults
+- Completely offline Room database storage with JSON import/export
+- Interactive daily malas chart, searchable monthly history, and A4 PDF report preview/export
+- Light Paper, Dark Ink, and System theme modes

@@ -1,0 +1,121 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 1,
+    "identityHash": "3ed263cbb977fe53e30edb60a63d31a4",
+    "entities": [
+      {
+        "tableName": "sadhna_settings",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER NOT NULL, `dailyTargetMalas` INTEGER NOT NULL, `beadsPerMala` INTEGER NOT NULL, `totalTargetMalas` INTEGER NOT NULL, `defaultMantra` TEXT NOT NULL, `defaultGuru` TEXT NOT NULL, PRIMARY KEY(`id`))",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "dailyTargetMalas",
+            "columnName": "dailyTargetMalas",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "beadsPerMala",
+            "columnName": "beadsPerMala",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "totalTargetMalas",
+            "columnName": "totalTargetMalas",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "defaultMantra",
+            "columnName": "defaultMantra",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "defaultGuru",
+            "columnName": "defaultGuru",
+            "affinity": "TEXT",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        }
+      },
+      {
+        "tableName": "sadhna_logs",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`date` TEXT NOT NULL, `dayNumber` INTEGER NOT NULL, `dayOfWeek` TEXT NOT NULL, `mantra` TEXT NOT NULL, `guru` TEXT NOT NULL, `malasCompleted` INTEGER NOT NULL, `totalMantras` INTEGER NOT NULL, `targetStatus` TEXT NOT NULL, PRIMARY KEY(`date`))",
+        "fields": [
+          {
+            "fieldPath": "date",
+            "columnName": "date",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "dayNumber",
+            "columnName": "dayNumber",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "dayOfWeek",
+            "columnName": "dayOfWeek",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "mantra",
+            "columnName": "mantra",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "guru",
+            "columnName": "guru",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "malasCompleted",
+            "columnName": "malasCompleted",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "totalMantras",
+            "columnName": "totalMantras",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "targetStatus",
+            "columnName": "targetStatus",
+            "affinity": "TEXT",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "date"
+          ]
+        }
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '3ed263cbb977fe53e30edb60a63d31a4')"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+# Gradle & Build outputs
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+.gradle/
+build/
+app/build/
+app/release/
+out/
+captures/
+.kotlin/
+
+# Local environment & signing secrets
+local.properties
+*.keystore
+*.jks
+*.p12
+
+# IDE & OS files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

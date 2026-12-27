@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer double sacred paper seal ring -->
+    <path
+        android:strokeColor="#E6B86A"
+        android:strokeWidth="2.4"
+        android:pathData="M54,20 A34,34 0 1,1 53.99,20 Z" />
+    <path
+        android:strokeColor="#FDF8F5"
+        android:strokeAlpha="0.35"
+        android:strokeWidth="1.0"
+        android:pathData="M54,24.5 A29.5,29.5 0 1,1 53.99,24.5 Z" />
+    <!-- Outer soft lotus petals in warm parchment -->
+    <path
+        android:fillColor="#FDF8F5"
+        android:fillAlpha="0.88"
+        android:pathData="M52,70 C40,68 31,59 29,48 C38,50 47,57 52,70 Z" />
+    <path
+        android:fillColor="#FDF8F5"
+        android:fillAlpha="0.88"
+        android:pathData="M56,70 C68,68 77,59 79,48 C70,50 61,57 56,70 Z" />
+    <!-- Center saffron gold lotus petal -->
+    <path
+        android:fillColor="#E6B86A"
+        android:pathData="M54,29 C60,40 65,49 65,58 C65,65 60,70 54,72 C48,70 43,65 43,58 C43,49 48,40 54,29 Z" />
+    <!-- Crisp inner center rib -->
+    <path
+        android:strokeColor="#6D2E1E"
+        android:strokeAlpha="0.45"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M54,37 L54,67" />
+    <!-- Pedestal & bindu -->
+    <path
+        android:fillColor="#E6B86A"
+        android:pathData="M42,76 C46,78.5 50,79.5 54,79.5 C58,79.5 62,78.5 66,76 C62,73.5 58,72.5 54,72.5 C50,72.5 46,73.5 42,76 Z" />
+</vector>

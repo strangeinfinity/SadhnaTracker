@@ -1,0 +1,14 @@
+Sadhna Tracker is a private, completely offline Android app for recording daily mantra and mala japa practice.
+
+Features:
+- Dashboard Overview: Track your overall Sankalpa goal progress, total days logged, total malas, total mantras, daily average, target hit rate, and an interactive daily malas bar chart.
+- Quick Log: Record or update daily practice with date picker, customizable mantra and optional guide/guru fields, quick +/- mala steppers, and live mantra calculation.
+- History Ledger: Browse entries grouped by month, filter by All, Target Met, or Partial, search by date, day number, mantra, or guide, sort newest/oldest, edit entries, or delete with undo.
+- JSON Backup & Restore: Export your settings and logs to a portable JSON file and import backups anytime.
+- A4 PDF Reports: Preview multi-page A4 reports in-app with customizable sections (KPIs, trend chart, monthly summary, and entry ledger) and save or share them.
+- Paper-Inspired Themes: Switch between System, Light Paper, and Dark Ink modes.
+
+Privacy & Freedom:
+- 100% offline with zero network permissions.
+- No ads, no analytics, no telemetry, and no proprietary SDKs.
+- All data stays locally on your device.

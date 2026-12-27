@@ -1,0 +1,1 @@
+Offline mantra and mala practice tracker with JSON backup and PDF reports
