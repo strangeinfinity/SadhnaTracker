@@ -1,6 +1,7 @@
 Categories:
-  - Sports & Health
-  - Time
+  - Habit Tracker
+  - Meditation
+  - Religion
 License: GPL-3.0-or-later
 AuthorName: strangeinfinity
 SourceCode: https://github.com/strangeinfinity/SadhnaTracker
@@ -12,14 +13,14 @@ RepoType: git
 Repo: https://github.com/strangeinfinity/SadhnaTracker.git
 
 Builds:
-  - versionName: 1.1.0
+  - versionName: '1.1.0'
     versionCode: 2
-    commit: v1.1.0
+    commit: 5719543208314a9be4df2b658ff58455511ecd77
     subdir: app
     gradle:
       - yes
 
 AutoUpdateMode: Version
 UpdateCheckMode: Tags
-CurrentVersion: 1.1.0
+CurrentVersion: '1.1.0'
 CurrentVersionCode: 2
