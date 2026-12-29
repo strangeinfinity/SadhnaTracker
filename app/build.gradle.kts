@@ -1,9 +1,22 @@
+import java.util.Properties
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
     alias(libs.plugins.kotlin.serialization)
     alias(libs.plugins.ksp)
 }
+
+val keystoreProperties = Properties().apply {
+    val file = rootProject.file("keystore.properties")
+    if (file.exists()) {
+        file.inputStream().use { load(it) }
+    }
+}
+
+fun signingProp(envName: String, propName: String): String? =
+    System.getenv(envName)?.takeIf { it.isNotBlank() }
+        ?: keystoreProperties.getProperty(propName)?.takeIf { it.isNotBlank() }
 
 kotlin {
     compilerOptions {
@@ -28,10 +41,27 @@ android {
         }
     }
 
+    val storeFilePath = signingProp("SIGNING_STORE_FILE", "storeFile")
+    val storePass = signingProp("SIGNING_STORE_PASSWORD", "storePassword")
+    val keyAliasVal = signingProp("SIGNING_KEY_ALIAS", "keyAlias")
+    val keyPass = signingProp("SIGNING_KEY_PASSWORD", "keyPassword")
+
+    if (storeFilePath != null && storePass != null && keyAliasVal != null && keyPass != null) {
+        signingConfigs {
+            create("release") {
+                storeFile = rootProject.file(storeFilePath)
+                storePassword = storePass
+                keyAlias = keyAliasVal
+                keyPassword = keyPass
+            }
+        }
+    }
+
     buildTypes {
         release {
             isMinifyEnabled = true
             isShrinkResources = true
+            signingConfig = signingConfigs.findByName("release")
             vcsInfo {
                 include = false
             }

@@ -1,5 +1,7 @@
 # Gradle & Build outputs
 *.apk
+*.idsig
+*.sha256
 *.ap_
 *.aab
 *.dex
@@ -14,6 +16,7 @@ captures/
 
 # Local environment & signing secrets
 local.properties
+keystore.properties
 *.keystore
 *.jks
 *.p12
